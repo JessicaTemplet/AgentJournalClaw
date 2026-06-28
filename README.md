@@ -32,8 +32,8 @@ The model never has to remember anything. It never has to call a function. It ju
 ## Setup
 
 ```bash
-git clone https://github.com/yourname/agent-journal
-cd agent-journal
+git clone https://github.com/JessicaTemplet/AgentJournalClaw.git
+cd AgentJournalClaw
 chmod +x init.sh
 ./init.sh
 ```
